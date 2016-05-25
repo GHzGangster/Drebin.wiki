@@ -44,6 +44,11 @@
 	DATA Chunk
 	0x7f8	4 bytes		Chunk id					"DATA"
 	0x7fc	int		Total size of unchunked samples
+	... sample data ...
+	... padding ... 
+	00 00 00 f0 00 00 00 10 00 00 00 00 [loop start chunk offset / 0x800]
+	00 00 00 f0 00 00 00 10 [unk 4 bytes] 00 00 00 00
+	... padding ..
 
 	Channel Mask
 	#define SPEAKER_FRONT_LEFT             0x1
