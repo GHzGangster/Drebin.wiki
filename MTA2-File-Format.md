@@ -82,5 +82,5 @@
 	some sort of volume modifier, fade control?
 	All 00's seems to be valid as well.
 	
-        Notes: Most unknowns are constant from what I've seen.
-        Typically, BGMs loop, DBMs do not.
+    Notes: Most unknowns are constant from what I've seen.
+    Typically, BGMs loop, DBMs do not.
