@@ -41,10 +41,6 @@
 	0x128	48 bytes	unknown						Look below
 	0x158	10 bytes	Padding						0xff
 	
-	Most unknowns are constant from what I've seen
-	
-	Typically, BGMs loop, DBMs do not
-	
 	Channel Mask
 	#define SPEAKER_FRONT_LEFT             0x1
 	#define SPEAKER_FRONT_RIGHT            0x2
@@ -86,3 +82,5 @@
 	some sort of volume modifier, fade control?
 	All 00's seems to be valid as well.
 	
+        Notes: Most unknowns are constant from what I've seen.
+        Typically, BGMs loop, DBMs do not.
