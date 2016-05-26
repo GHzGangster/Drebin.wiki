@@ -43,7 +43,7 @@
 	
 	DATA Chunk
 	0x7f8	4 bytes		Chunk id					"DATA"
-	0x7fc	int		Total size of unchunked samples
+	0x7fc	int		Total size of unchunked data
 	... sample data ...
 	... padding ... 
 	00 00 00 f0 00 00 00 10 00 00 00 00 [loop start chunk offset / 0x800]
